@@ -1,0 +1,4 @@
+com\botica\backend\repository\UsuarioRepository.class
+com\botica\backend\controller\AuthController.class
+com\botica\backend\model\Usuario.class
+com\botica\backend\BackendApplication.class
